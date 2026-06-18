@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bandlamudi Soumya | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:Poppins,sans-serif; background:#f9f9f9; color:#333; }
+    nav {
+      background: linear-gradient(90deg, #6c63ff, #a78bfa);
+      box-shadow:0 2px 10px rgba(108,99,255,0.3);
+      padding:16px 8%;
+      display:flex; justify-content:space-between; align-items:center;
+      position:sticky; top:0; z-index:100;
+    }
+    .logo { font-size:1.3rem; font-weight:700; color:#fff; }
+    .nav-links { list-style:none; display:flex; gap:28px; }
+    .nav-links a { text-decoration:none; color:rgba(255,255,255,0.9); font-size:0.9rem; font-weight:500; }
+    .nav-links a:hover { color:#fff; }
+    #home { display:flex; align-items:center; justify-content:space-between; padding:80px 8%; background:linear-gradient(135deg,#f0eeff 0%,#fff 100%); min-height:90vh; }
+    .home-text { flex:1; }
+    .home-text h3 { font-size:1rem; color:#6c63ff; font-weight:600; margin-bottom:6px; }
+    .home-text h1 { font-size:2.6rem; font-weight:700; line-height:1.2; margin-bottom:10px; }
+    .home-text h2 { font-size:1.2rem; font-weight:500; color:#777; margin-bottom:18px; }
+    .home-text p { color:#666; font-size:0.95rem; line-height:1.8; max-width:440px; margin-bottom:28px; }
+    .btn { background:#6c63ff; color:#fff; padding:12px 28px; border-radius:6px; text-decoration:none; font-weight:600; font-size:0.9rem; display:inline-block; }
+    .home-image { flex-shrink:0; margin-left:60px; }
+    .profile-pic { width:280px; height:280px; border-radius:50%; object-fit:cover; object-position:top; border:5px solid #6c63ff; box-shadow:0 8px 30px rgba(108,99,255,0.25); }
+    #about { padding:70px 8%; background:#fff; }
+    #about h2, #skills h2, #contact h2 { font-size:1.8rem; font-weight:700; margin-bottom:6px; }
+    #about h2 span, #skills h2 span, #contact h2 span { color:#6c63ff; }
+    .underline { width:50px; height:3px; background:#6c63ff; border-radius:2px; margin-bottom:30px; }
+    #about p { color:#666; line-height:1.9; max-width:700px; font-size:0.95rem; }
+    #skills { padding:70px 8%; background:#f9f9f9; }
+    .skills-list { display:flex; flex-wrap:wrap; gap:14px; margin-top:30px; }
+    .skill-badge { background:#fff; border:2px solid #6c63ff; color:#6c63ff; padding:10px 22px; border-radius:50px; font-weight:600; font-size:0.88rem; }
+    #contact { padding:70px 8%; background:#fff; }
+    #contact p { color:#666; margin-top:16px; font-size:0.95rem; }
+    #contact a { color:#6c63ff; text-decoration:none; font-weight:600; }
+    @media(max-width:700px){ #home { flex-direction:column; text-align:center; } .home-image { margin:30px 0 0; } }
+  </style>
+</head>
+<body>
+<nav>
+  <div class="logo">Soumya</div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+<section id="home">
+  <div class="home-text">
+    <h3>Hello, Its Me</h3>
+    <h1>Bandlamudi Soumya</h1>
+    <h2>Full Stack Developer</h2>
+    <p>I am a B.Tech CSE student passionate about building beautiful and functional web applications. I love learning new technologies and turning ideas into reality through code.</p>
+    <a href="#contact" class="btn">About Me</a>
+  </div>
+  <div class="home-image">
+    <img class="profile-pic" src="img.jpg.jpg" alt="Bandlamudi Soumya"/>
+  </div>
+</section>
+<section id="about">
+  <h2>About <span>Me</span></h2>
+  <div class="underline"></div>
+  <p>Hi! I am <strong>Bandlamudi Soumya</strong>, a Computer Science and Engineering student with a keen interest in Full Stack Development. I enjoy working on both frontend and backend technologies and I am always eager to take on new challenges. My goal is to build impactful software that solves real-world problems.</p>
+  <br/>
+  <a href="Resume(X1).pdf" target="_blank" class="btn">Download Resume</a>
+</section>
+<section id="skills">
+  <h2>My <span>Skills</span></h2>
+  <div class="underline"></div>
+  <div class="skills-list">
+    <span class="skill-badge">C</span>
+    <span class="skill-badge">Java</span>
+    <span class="skill-badge">Python</span>
+    <span class="skill-badge">HTML5</span>
+    <span class="skill-badge">CSS3</span>
+    <span class="skill-badge">JavaScript</span>
+  </div>
+</section>
+<section id="contact">
+  <h2>Contact <span>Me</span></h2>
+  <div class="underline"></div>
+  <p>Email: <a href="mailto:soumyabandlamudi06@email.com">soumyabandlamudi06@email.com</a></p>
+  <p>Phone: +91 9491351385</p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/bandlamudi-soumya-b40868396" target="_blank">linkedin.com/in/bandlamudi-soumya-b40868396</a></p>
+</section>
+</body>
+</html>
